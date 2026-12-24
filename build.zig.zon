@@ -1,7 +1,7 @@
 .{
     .name = .seks,
     // `seks --version` prints this value.
-    .version = "0.1.0",
+    .version = "0.2.0",
     // The Zig toolchain made this id when the package was created. It never
     // changes. Changing it has security and trust implications.
     .fingerprint = 0x59d74b4fc28ac18c,

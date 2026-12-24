@@ -1,0 +1,1048 @@
+{
+  "full_name": "Rex",
+  "note": "Rex 1.0.2 for Mac defaults; init.lua and Settings can override them. Copy mode keys work only in copy mode.",
+  "source": "https://www.superlogical.com/rex/docs/reference/mac-actions",
+  "binding_groups": [
+    {
+      "id": 1,
+      "title": "Windows and app",
+      "bindings": [
+        {
+          "id": 1,
+          "keys": [
+            "Cmd+Shift+N"
+          ],
+          "effect": "New window"
+        },
+        {
+          "id": 2,
+          "keys": [
+            "Cmd+Shift+W"
+          ],
+          "effect": "Close window"
+        },
+        {
+          "id": 3,
+          "keys": [
+            "Cmd+W"
+          ],
+          "effect": "Close focused pane; otherwise the tab, then the window"
+        },
+        {
+          "id": 4,
+          "keys": [
+            "Cmd+Ctrl+F"
+          ],
+          "effect": "Toggle full screen"
+        },
+        {
+          "id": 5,
+          "keys": [
+            "Cmd+Shift+P"
+          ],
+          "effect": "Command palette"
+        },
+        {
+          "id": 6,
+          "keys": [
+            "Cmd+,"
+          ],
+          "effect": "Settings"
+        },
+        {
+          "id": 7,
+          "keys": [
+            "Cmd+Shift+,"
+          ],
+          "effect": "Diagnostics"
+        },
+        {
+          "id": 8,
+          "keys": [
+            "Cmd+Shift+U"
+          ],
+          "effect": "Install update"
+        },
+        {
+          "id": 9,
+          "keys": [
+            "Cmd+Shift+Opt+U"
+          ],
+          "effect": "Relaunch into update when idle"
+        },
+        {
+          "id": 10,
+          "keys": [
+            "Cmd+Shift+."
+          ],
+          "effect": "Dismiss notice"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Sessions",
+      "bindings": [
+        {
+          "id": 11,
+          "keys": [
+            "Cmd+N"
+          ],
+          "effect": "New session"
+        },
+        {
+          "id": 12,
+          "keys": [
+            "Cmd+Opt+N"
+          ],
+          "effect": "New session on a chosen host"
+        },
+        {
+          "id": 13,
+          "keys": [
+            "Cmd+K"
+          ],
+          "effect": "Switch session"
+        },
+        {
+          "id": 14,
+          "keys": [
+            "Cmd+Shift+T"
+          ],
+          "effect": "Reopen last closed pane; repeat for earlier ones"
+        },
+        {
+          "id": 15,
+          "keys": [
+            "Cmd+R"
+          ],
+          "effect": "Refresh sessions"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Tabs",
+      "bindings": [
+        {
+          "id": 16,
+          "keys": [
+            "Cmd+T"
+          ],
+          "effect": "New tab"
+        },
+        {
+          "id": 17,
+          "keys": [
+            "Cmd+Opt+W"
+          ],
+          "effect": "Close tab"
+        },
+        {
+          "id": 18,
+          "keys": [
+            "Ctrl+Tab",
+            "Cmd+Shift+]"
+          ],
+          "effect": "Next tab"
+        },
+        {
+          "id": 19,
+          "keys": [
+            "Ctrl+Shift+Tab",
+            "Cmd+Shift+["
+          ],
+          "effect": "Previous tab"
+        },
+        {
+          "id": 20,
+          "keys": [
+            "Cmd+1"
+          ],
+          "effect": "Go to tab 1"
+        },
+        {
+          "id": 21,
+          "keys": [
+            "Cmd+2"
+          ],
+          "effect": "Go to tab 2"
+        },
+        {
+          "id": 22,
+          "keys": [
+            "Cmd+3"
+          ],
+          "effect": "Go to tab 3"
+        },
+        {
+          "id": 23,
+          "keys": [
+            "Cmd+4"
+          ],
+          "effect": "Go to tab 4"
+        },
+        {
+          "id": 24,
+          "keys": [
+            "Cmd+5"
+          ],
+          "effect": "Go to tab 5"
+        },
+        {
+          "id": 25,
+          "keys": [
+            "Cmd+6"
+          ],
+          "effect": "Go to tab 6"
+        },
+        {
+          "id": 26,
+          "keys": [
+            "Cmd+7"
+          ],
+          "effect": "Go to tab 7"
+        },
+        {
+          "id": 27,
+          "keys": [
+            "Cmd+8"
+          ],
+          "effect": "Go to tab 8"
+        },
+        {
+          "id": 28,
+          "keys": [
+            "Cmd+9"
+          ],
+          "effect": "Go to tab 9"
+        },
+        {
+          "id": 29,
+          "keys": [
+            "Ctrl+Shift+Up"
+          ],
+          "effect": "Move tab backward"
+        },
+        {
+          "id": 30,
+          "keys": [
+            "Ctrl+Shift+Down"
+          ],
+          "effect": "Move tab forward"
+        },
+        {
+          "id": 31,
+          "keys": [
+            "Cmd+Opt+U"
+          ],
+          "effect": "Toggle unread mark"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Split panes",
+      "bindings": [
+        {
+          "id": 32,
+          "keys": [
+            "Cmd+D",
+            "Cmd+Shift+Right"
+          ],
+          "effect": "Split right"
+        },
+        {
+          "id": 33,
+          "keys": [
+            "Cmd+Shift+D",
+            "Cmd+Shift+Down"
+          ],
+          "effect": "Split down"
+        },
+        {
+          "id": 34,
+          "keys": [
+            "Cmd+Shift+Left"
+          ],
+          "effect": "Split left"
+        },
+        {
+          "id": 35,
+          "keys": [
+            "Cmd+Shift+Up"
+          ],
+          "effect": "Split up"
+        },
+        {
+          "id": 36,
+          "keys": [
+            "Cmd+Enter"
+          ],
+          "effect": "Split in the best-fitting direction"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Focus panes",
+      "bindings": [
+        {
+          "id": 37,
+          "keys": [
+            "Cmd+Opt+Left"
+          ],
+          "effect": "Focus pane left"
+        },
+        {
+          "id": 38,
+          "keys": [
+            "Cmd+Opt+Down"
+          ],
+          "effect": "Focus pane down"
+        },
+        {
+          "id": 39,
+          "keys": [
+            "Cmd+Opt+Up"
+          ],
+          "effect": "Focus pane up"
+        },
+        {
+          "id": 40,
+          "keys": [
+            "Cmd+Opt+Right"
+          ],
+          "effect": "Focus pane right"
+        },
+        {
+          "id": 41,
+          "keys": [
+            "Cmd+]"
+          ],
+          "effect": "Next pane"
+        },
+        {
+          "id": 42,
+          "keys": [
+            "Cmd+["
+          ],
+          "effect": "Previous pane"
+        },
+        {
+          "id": 43,
+          "keys": [
+            "Cmd+Opt+["
+          ],
+          "effect": "Back to last visited pane, in any tab or session"
+        },
+        {
+          "id": 44,
+          "keys": [
+            "Cmd+Opt+]"
+          ],
+          "effect": "Forward to the pane you went back from"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Arrange panes",
+      "bindings": [
+        {
+          "id": 45,
+          "keys": [
+            "Cmd+Shift+Opt+Left"
+          ],
+          "effect": "Move pane left"
+        },
+        {
+          "id": 46,
+          "keys": [
+            "Cmd+Shift+Opt+Down"
+          ],
+          "effect": "Move pane down"
+        },
+        {
+          "id": 47,
+          "keys": [
+            "Cmd+Shift+Opt+Up"
+          ],
+          "effect": "Move pane up"
+        },
+        {
+          "id": 48,
+          "keys": [
+            "Cmd+Shift+Opt+Right"
+          ],
+          "effect": "Move pane right"
+        },
+        {
+          "id": 49,
+          "keys": [
+            "Cmd+Shift+Enter"
+          ],
+          "effect": "Zoom pane"
+        },
+        {
+          "id": 50,
+          "keys": [
+            "Cmd+Opt+Enter"
+          ],
+          "effect": "Float pane"
+        },
+        {
+          "id": 51,
+          "keys": [
+            "Cmd+Opt+M"
+          ],
+          "effect": "Minimize floating window"
+        },
+        {
+          "id": 52,
+          "keys": [
+            "Cmd+Shift+Opt+Enter"
+          ],
+          "effect": "Minimize all floating windows"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Files and paths",
+      "bindings": [
+        {
+          "id": 53,
+          "keys": [
+            "Cmd+P"
+          ],
+          "effect": "Go to anything"
+        },
+        {
+          "id": 54,
+          "keys": [
+            "Cmd+Shift+G"
+          ],
+          "effect": "Go to directory"
+        },
+        {
+          "id": 55,
+          "keys": [
+            "Cmd+Ctrl+I"
+          ],
+          "effect": "Insert path"
+        },
+        {
+          "id": 56,
+          "keys": [
+            "Cmd+Y"
+          ],
+          "effect": "Preview files and links on screen in Quick Look"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Scrollback",
+      "bindings": [
+        {
+          "id": 57,
+          "keys": [
+            "Cmd+PageUp"
+          ],
+          "effect": "Page up"
+        },
+        {
+          "id": 58,
+          "keys": [
+            "Cmd+PageDown"
+          ],
+          "effect": "Page down"
+        },
+        {
+          "id": 59,
+          "keys": [
+            "Cmd+Home"
+          ],
+          "effect": "Scroll to top"
+        },
+        {
+          "id": 60,
+          "keys": [
+            "Cmd+End"
+          ],
+          "effect": "Scroll to bottom"
+        },
+        {
+          "id": 61,
+          "keys": [
+            "Cmd+Up"
+          ],
+          "effect": "Previous prompt"
+        },
+        {
+          "id": 62,
+          "keys": [
+            "Cmd+Down"
+          ],
+          "effect": "Next prompt"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Find",
+      "note": "Cmd+Shift+G is also a default for Go to directory.",
+      "bindings": [
+        {
+          "id": 63,
+          "keys": [
+            "Cmd+F"
+          ],
+          "effect": "Find"
+        },
+        {
+          "id": 64,
+          "keys": [
+            "Cmd+G"
+          ],
+          "effect": "Next match"
+        },
+        {
+          "id": 65,
+          "keys": [
+            "Cmd+Shift+G"
+          ],
+          "effect": "Previous match"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "View",
+      "bindings": [
+        {
+          "id": 66,
+          "keys": [
+            "Cmd+Plus",
+            "Cmd+="
+          ],
+          "effect": "Larger font"
+        },
+        {
+          "id": 67,
+          "keys": [
+            "Cmd+-"
+          ],
+          "effect": "Smaller font"
+        },
+        {
+          "id": 68,
+          "keys": [
+            "Cmd+0"
+          ],
+          "effect": "Reset font size"
+        },
+        {
+          "id": 69,
+          "keys": [
+            "Cmd+/"
+          ],
+          "effect": "Toggle sidebar"
+        },
+        {
+          "id": 70,
+          "keys": [
+            "Cmd+."
+          ],
+          "effect": "Toggle activity"
+        },
+        {
+          "id": 71,
+          "keys": [
+            "Cmd+Opt+F"
+          ],
+          "effect": "Focus tab filter"
+        },
+        {
+          "id": 72,
+          "keys": [
+            "Cmd+Shift+S"
+          ],
+          "effect": "Toggle toolbar layout"
+        },
+        {
+          "id": 73,
+          "keys": [
+            "Cmd+Opt+T"
+          ],
+          "effect": "Reveal toolbar"
+        },
+        {
+          "id": 74,
+          "keys": [
+            "Cmd+Shift+Opt+T"
+          ],
+          "effect": "Reveal pane header"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Line editing",
+      "bindings": [
+        {
+          "id": 75,
+          "keys": [
+            "Cmd+Left"
+          ],
+          "effect": "Line start"
+        },
+        {
+          "id": 76,
+          "keys": [
+            "Cmd+Right"
+          ],
+          "effect": "Line end"
+        },
+        {
+          "id": 77,
+          "keys": [
+            "Opt+Left"
+          ],
+          "effect": "Previous word"
+        },
+        {
+          "id": 78,
+          "keys": [
+            "Opt+Right"
+          ],
+          "effect": "Next word"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Copy mode: enter, copy and exit",
+      "bindings": [
+        {
+          "id": 79,
+          "keys": [
+            "Cmd+Shift+C"
+          ],
+          "effect": "Enter copy mode"
+        },
+        {
+          "id": 80,
+          "keys": [
+            "y",
+            "Enter"
+          ],
+          "effect": "Copy selection and exit"
+        },
+        {
+          "id": 81,
+          "keys": [
+            "D"
+          ],
+          "effect": "Copy to line end and exit"
+        },
+        {
+          "id": 82,
+          "keys": [
+            "Esc",
+            "q"
+          ],
+          "effect": "Exit copy mode"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "Copy mode: move",
+      "note": "Type a number first to repeat a motion, for example 5 j.",
+      "bindings": [
+        {
+          "id": 83,
+          "keys": [
+            "h",
+            "Left"
+          ],
+          "effect": "Move left"
+        },
+        {
+          "id": 84,
+          "keys": [
+            "j",
+            "Down"
+          ],
+          "effect": "Move down"
+        },
+        {
+          "id": 85,
+          "keys": [
+            "k",
+            "Up"
+          ],
+          "effect": "Move up"
+        },
+        {
+          "id": 86,
+          "keys": [
+            "l",
+            "Right"
+          ],
+          "effect": "Move right"
+        },
+        {
+          "id": 87,
+          "keys": [
+            "w"
+          ],
+          "effect": "Next word"
+        },
+        {
+          "id": 88,
+          "keys": [
+            "b"
+          ],
+          "effect": "Previous word"
+        },
+        {
+          "id": 89,
+          "keys": [
+            "e"
+          ],
+          "effect": "Word end"
+        },
+        {
+          "id": 90,
+          "keys": [
+            "W"
+          ],
+          "effect": "Next space-separated word"
+        },
+        {
+          "id": 91,
+          "keys": [
+            "B"
+          ],
+          "effect": "Previous space-separated word"
+        },
+        {
+          "id": 92,
+          "keys": [
+            "E"
+          ],
+          "effect": "Space-separated word end"
+        },
+        {
+          "id": 93,
+          "keys": [
+            "0",
+            "Home"
+          ],
+          "effect": "Line start"
+        },
+        {
+          "id": 94,
+          "keys": [
+            "^"
+          ],
+          "effect": "First nonblank"
+        },
+        {
+          "id": 95,
+          "keys": [
+            "$",
+            "End"
+          ],
+          "effect": "Line end"
+        },
+        {
+          "id": 96,
+          "keys": [
+            "H"
+          ],
+          "effect": "Screen top"
+        },
+        {
+          "id": 97,
+          "keys": [
+            "M"
+          ],
+          "effect": "Screen middle"
+        },
+        {
+          "id": 98,
+          "keys": [
+            "L"
+          ],
+          "effect": "Screen bottom"
+        },
+        {
+          "id": 99,
+          "keys": [
+            "Ctrl+U"
+          ],
+          "effect": "Half-page up"
+        },
+        {
+          "id": 100,
+          "keys": [
+            "Ctrl+D"
+          ],
+          "effect": "Half-page down"
+        },
+        {
+          "id": 101,
+          "keys": [
+            "Ctrl+B",
+            "PageUp"
+          ],
+          "effect": "Page up"
+        },
+        {
+          "id": 102,
+          "keys": [
+            "Ctrl+F",
+            "PageDown"
+          ],
+          "effect": "Page down"
+        },
+        {
+          "id": 103,
+          "keys": [
+            "Ctrl+Y"
+          ],
+          "effect": "Scroll view up one line"
+        },
+        {
+          "id": 104,
+          "keys": [
+            "Ctrl+E"
+          ],
+          "effect": "Scroll view down one line"
+        },
+        {
+          "id": 105,
+          "keys": [
+            "g"
+          ],
+          "effect": "History start"
+        },
+        {
+          "id": 106,
+          "keys": [
+            "G"
+          ],
+          "effect": "History end"
+        },
+        {
+          "id": 107,
+          "keys": [
+            "{"
+          ],
+          "effect": "Previous paragraph"
+        },
+        {
+          "id": 108,
+          "keys": [
+            "}"
+          ],
+          "effect": "Next paragraph"
+        },
+        {
+          "id": 109,
+          "keys": [
+            "%"
+          ],
+          "effect": "Matching bracket"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "Copy mode: select",
+      "note": "A selection made with Shift ends when you move without Shift.",
+      "bindings": [
+        {
+          "id": 110,
+          "keys": [
+            "v"
+          ],
+          "effect": "Select characters"
+        },
+        {
+          "id": 111,
+          "keys": [
+            "V"
+          ],
+          "effect": "Select lines"
+        },
+        {
+          "id": 112,
+          "keys": [
+            "Ctrl+V"
+          ],
+          "effect": "Select a block"
+        },
+        {
+          "id": 113,
+          "keys": [
+            "o"
+          ],
+          "effect": "Go to other end of selection"
+        },
+        {
+          "id": 114,
+          "keys": [
+            "Shift+Left"
+          ],
+          "effect": "Select left"
+        },
+        {
+          "id": 115,
+          "keys": [
+            "Shift+Down"
+          ],
+          "effect": "Select down"
+        },
+        {
+          "id": 116,
+          "keys": [
+            "Shift+Up"
+          ],
+          "effect": "Select up"
+        },
+        {
+          "id": 117,
+          "keys": [
+            "Shift+Right"
+          ],
+          "effect": "Select right"
+        },
+        {
+          "id": 118,
+          "keys": [
+            "Shift+Opt+Left"
+          ],
+          "effect": "Select word left"
+        },
+        {
+          "id": 119,
+          "keys": [
+            "Shift+Opt+Right"
+          ],
+          "effect": "Select word right"
+        },
+        {
+          "id": 120,
+          "keys": [
+            "Shift+Home",
+            "Cmd+Shift+Left"
+          ],
+          "effect": "Select to line start"
+        },
+        {
+          "id": 121,
+          "keys": [
+            "Shift+End",
+            "Cmd+Shift+Right"
+          ],
+          "effect": "Select to line end"
+        },
+        {
+          "id": 122,
+          "keys": [
+            "Shift+PageUp"
+          ],
+          "effect": "Select one page up"
+        },
+        {
+          "id": 123,
+          "keys": [
+            "Shift+PageDown"
+          ],
+          "effect": "Select one page down"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "Copy mode: search",
+      "bindings": [
+        {
+          "id": 124,
+          "keys": [
+            "/"
+          ],
+          "effect": "Search forward"
+        },
+        {
+          "id": 125,
+          "keys": [
+            "?"
+          ],
+          "effect": "Search backward"
+        },
+        {
+          "id": 126,
+          "keys": [
+            "n"
+          ],
+          "effect": "Repeat search"
+        },
+        {
+          "id": 127,
+          "keys": [
+            "N"
+          ],
+          "effect": "Repeat search in the opposite direction"
+        },
+        {
+          "id": 128,
+          "keys": [
+            "f"
+          ],
+          "effect": "Find next typed character in line"
+        },
+        {
+          "id": 129,
+          "keys": [
+            "F"
+          ],
+          "effect": "Find previous typed character in line"
+        },
+        {
+          "id": 130,
+          "keys": [
+            "t"
+          ],
+          "effect": "Move to just before next typed character"
+        },
+        {
+          "id": 131,
+          "keys": [
+            "T"
+          ],
+          "effect": "Move to just after previous typed character"
+        },
+        {
+          "id": 132,
+          "keys": [
+            ";"
+          ],
+          "effect": "Repeat character find"
+        },
+        {
+          "id": 133,
+          "keys": [
+            ","
+          ],
+          "effect": "Repeat character find in the opposite direction"
+        }
+      ]
+    }
+  ]
+}
